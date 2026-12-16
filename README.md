@@ -2,12 +2,12 @@
 
 Offline, two-way navigation comments for Kotlin / Kotlin Multiplatform. No AI, no API, no network.
 
-[![CI](https://github.com/<OWNER>/source-navigator/actions/workflows/ci.yml/badge.svg)](https://github.com/<OWNER>/source-navigator/actions/workflows/ci.yml)
+[![CI](https://github.com/hemat-token/source-navigator/actions/workflows/ci.yml/badge.svg)](https://github.com/hemat-token/source-navigator/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/source-navigator)](https://pypi.org/project/source-navigator/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 
-**Ecosystem:** [projdoc](https://github.com/<OWNER>/projdoc) · [runbook-tool](https://github.com/<OWNER>/runbook-tool) · [reposkel](https://github.com/<OWNER>/reposkel) — *4 tools that dogfood each other in CI*
+**Ecosystem:** [projdoc](https://github.com/hemat-token/projdoc) · [runbook-tool](https://github.com/hemat-token/runbook-tool) · [reposkel](https://github.com/hemat-token/reposkel) — *4 tools that dogfood each other in CI*
 
 Source Navigator menyalin project Anda, lalu menambahkan komentar di **deklarasi** (dipakai di mana) dan di **lokasi pemakaian** (dideklarasikan di mana). Berguna saat membaca codebase tanpa IDE, saat review, atau saat membagikan source sebagai teks.
 
@@ -116,9 +116,9 @@ Project ini **dibangun saling pakai** dengan 3 tools saudara — lihat CI [`.git
 
 | Tool | Peran di CI source-navigator |
 |------|------------------------------|
-| **[projdoc](https://github.com/<OWNER>/projdoc)** | Generate `STRUCTURE.md` untuk project ini (lihat artifact `structure-md`) |
-| **[runbook-tool](https://github.com/<OWNER>/runbook-tool)** | Analisis log `pytest` sendiri → hasil `ai-task.md` (lihat artifact `runbook-self`) |
-| **[reposkel](https://github.com/<OWNER>/reposkel)** | Template CI ini di-generate via reposkel `--type python` |
+| **[projdoc](https://github.com/hemat-token/projdoc)** | Generate `STRUCTURE.md` untuk project ini (lihat artifact `structure-md`) |
+| **[runbook-tool](https://github.com/hemat-token/runbook-tool)** | Analisis log `pytest` sendiri → hasil `ai-task.md` (lihat artifact `runbook-self`) |
+| **[reposkel](https://github.com/hemat-token/reposkel)** | Template CI ini di-generate via reposkel `--type python` |
 
 > Artifact CI bisa di-download dari run workflow: `structure-md`, `runbook-self`.
 

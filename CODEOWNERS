@@ -1,0 +1,29 @@
+# Source Navigator - Code Owners
+# These users will be automatically requested for review when files they own are modified.
+
+# Global owners (fallback)
+* @hemat-token
+
+# Core analyzer
+/source_navigator/analyzer/ @smooth
+
+# Scanner
+/source_navigator/scanner/ @smooth
+
+# Annotator (comment insertion)
+/source_navigator/annotator/ @smooth
+
+# Output (reports, backups, transactions)
+/source_navigator/output/ @smooth
+
+# CLI
+/source_navigator/cli.py @smooth
+
+# Configuration
+/source_navigator/config.py @smooth
+
+# Tests
+/tests/ @smooth
+
+# Documentation
+/docs/ @smooth
