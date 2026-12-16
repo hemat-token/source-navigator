@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "source-navigator"
-version = "0.0.1"
+version = "0.1.1"
 description = "Offline, two-way navigation comments for Kotlin and Kotlin Multiplatform source code"
 readme = "README.md"
 requires-python = ">=3.9"
