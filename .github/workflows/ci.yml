@@ -32,7 +32,6 @@ jobs:
         run: python -m source_navigator --help
 
   # Dogfooding: generate STRUCTURE.md for this project using projdoc
-  continue-on-error: true
   projdoc:
     continue-on-error: true
     name: Generate STRUCTURE.md (projdoc dogfooding)
@@ -55,8 +54,8 @@ jobs:
           retention-days: 7
 
   # Dogfooding: analyze own Kotlin code with source-navigator (if any .kt files)
-  continue-on-error: true
   self-navigate:
+    continue-on-error: true
     name: Self-navigate Kotlin sources (source-navigator dogfooding)
     runs-on: ubuntu-latest
     steps:
@@ -82,8 +81,8 @@ jobs:
         continue-on-error: true
 
   # Dogfooding: run runbook-tool on own test logs
-  continue-on-error: true
   runbook-self:
+    continue-on-error: true
     name: Analyze own test logs (runbook-tool dogfooding)
     runs-on: ubuntu-latest
     steps:
