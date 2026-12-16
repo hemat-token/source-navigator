@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "source-navigator"
+version = "0.0.1"
+description = "Offline, two-way navigation comments for Kotlin and Kotlin Multiplatform source code"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["kotlin", "static-analysis", "code-navigation", "kotlin-multiplatform", "cli"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+source-navigator = "source_navigator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["source_navigator*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
