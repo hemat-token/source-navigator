@@ -8,7 +8,7 @@ version = "0.1.1"
 description = "Offline, two-way navigation comments for Kotlin and Kotlin Multiplatform source code"
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = "MIT"
 keywords = ["kotlin", "static-analysis", "code-navigation", "kotlin-multiplatform", "cli"]
 dependencies = []
 
